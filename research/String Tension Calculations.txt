@@ -1,0 +1,19 @@
+﻿T = 4 * μ * L² * f²
+Variables (SI Units):
+* T = Tension in newtons (N)
+* μ = Mass per unit length in kg/m
+* L = Speaking (vibrating) length in meters (m)
+* f = Frequency in hertz (Hz)
+Finding μ for Plain Steel Wire:
+μ = π * (d / 2)² * ρ
+* d = Wire diameter in meters (m)
+* ρ = Density of piano wire (~7,850 kg/m³)
+US Customary Units (Pounds-Force):
+T = (UW * (2 * L * f)²) / 386.4
+* T = Tension in pounds-force (lbf)
+* UW = Unit weight of the wire in lb/in
+* L = Speaking length in inches (in)
+* f = Frequency in hertz (Hz)
+Quick Conversions:
+* 1 N = 0.2248 lbf
+* 1 lbf = 4.4482 N
