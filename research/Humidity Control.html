@@ -1,0 +1,562 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head id="Head1"><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><title>
+	Humidity Control - Teacher Resources
+</title><meta name='audience' content='ALL' /><meta name='rating' content='General' /><meta name='distribution' content='Global, Worldwide' /><meta name='copyright' content='Higher Logic, LLC' /><meta name='content-language' content='EN' /><meta name='referrer' content='strict-origin-when-cross-origin' /><link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet"><link rel='SHORTCUT ICON' href='https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/ptgfavicon.jpg' type='image/jpeg' /><link href='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/Font-Awesome/7.1.0-pro/css/all.min.css' type='text/css' rel='stylesheet' /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerpolicy="no-referrer" /><link href='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/bootstrap/3.4.1/css/bootstrap.min.css' rel='stylesheet' /><link type='text/css' rel='stylesheet' href='https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/Bundles/Desktop_bundle.min.87a683b57e80cd8537b79c6982573a901dcf1002.hash.css'/><link href='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/jquery/jquery-ui-1.13.3.min.css' type='text/css' rel='stylesheet' /><link href='https://d132x6oi8ychic.cloudfront.net/higherlogic/microsite/generatecss/b8a61992-5ab2-4f34-a566-1f0d04fe7942/efd95387-08c5-48a8-bfb6-018a671d8af4/639039141121930000/34' type='text/css' rel='stylesheet' /><link type='text/css' rel='stylesheet' href='https://fonts.googleapis.com/icon?family=Material+Icons' /><link type='text/css' rel='stylesheet' href='https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css' /><link type='text/css' rel='stylesheet' href='https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick-theme.css' /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/7.21.6/video-js.min.css" integrity="sha512-kCCb9I/QM9hw+hm+JlN2ounNo2bRFZ4r9guSBv0BYk7RezWV2H8eI1unYnpJrU8+2g773WW1qNG+fSQ0X7M3Tg==" crossorigin="anonymous" referrerpolicy="no-referrer"><script type='text/javascript' src='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/JavaScript/promise-fetch-polyfill.js'></script><script type='text/javascript' src='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/JavaScript/systemjs/3.1.6/system.min.js'></script><script type='systemjs-importmap' src='/HigherLogic/JavaScript/importmapping-cdn.json?639340517387418473'></script><script type='text/javascript' src='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/jquery/jquery-3.7.1.min.js'></script><script src='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/jquery/jquery-migrate-3.5.2.min.js'></script><script type='text/javascript' src='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/jquery/jquery-ui-1.13.3.min.js'></script>
+                <script>
+                    window.i18nConfig = {
+                        initialLanguage: 'en',
+                        i18nPaths: {"i18n/js-en.json":"https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/i18n/js-en.28ec084c.json","i18n/react-en.json":"https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/i18n/react-en.4f96b218.json"},
+                        languages: [{"languageCode":"en","cultureCode":"en-US","displayName":"English (United States)"}]
+                    };
+                </script><script src='https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/i18n/index.ea931f70.js'></script><script src='https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/bootstrap/3.4.1/js/bootstrap.min.js'></script><script type='text/javascript'>var higherlogic_crestApi_origin = 'https://api.connectedcommunity.org'</script><script type='text/javascript' src='/HigherLogic/CORS/easyXDM/easyXDM.Min.js'></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/prism.min.js" integrity="sha512-axJX7DJduStuBB8ePC8ryGzacZPr3rdLaIDZitiEgWWk2gsXxEFlm4UW0iNzj2h3wp5mOylgHAzBzM4nRSvTZA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/plugins/autoloader/prism-autoloader.min.js" integrity="sha512-xCfKr8zIONbip3Q1XG/u5x40hoJ0/DtP1bxyMEi0GWzUFoUffE+Dfw1Br8j55RRt9qG7bGKsh+4tSb1CvFHPSA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/7.21.6/video.min.js" integrity="sha512-jp3tLLWBMPcSTiyp0e+aYqnXo9ffLfMbU3c5A2wJYxX97nX4FDN2TUNDR/kx/39G+EkA5XKr0ZJU8K0xSSV/oA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script type='text/javascript' src='https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/Bundles/Desktop_bundle.min.6340d4a98005ce28e4714351885107e40904c3ea.hash.js'></script><script type='text/javascript' src='https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js'></script><script type='text/javascript' src='https://use.fortawesome.com/6d557d47.js'></script><script>window.CDN_PATH = 'https://d3uf7shreuzboy.cloudfront.net'</script><script>var filestackUrl = 'https://static.filestackapi.com/filestack-js/3.51.5/filestack.min.js'; var filestackIntegrity = 'sha512-zQny1fbq1Gi/xHpCzmUI04G5F7fLH5YfWWUEU9BskJ5iL108yH0n0aHbVPGze4pMMBkZjeL5V4F+gkSDlofSAA==';</script><!-- Google Tag Manager --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KFFVR2');</script><!-- End Google Tag Manager --><style type="text/css">
+	/* <![CDATA[ */
+	#BottomMenu img.icon { border-style:none;vertical-align:middle; }
+	#BottomMenu img.separator { border-style:none;display:block; }
+	#BottomMenu img.horizontal-separator { border-style:none;vertical-align:middle; }
+	#BottomMenu ul { list-style:none;margin:0;padding:0;width:auto; }
+	#BottomMenu ul.dynamic { z-index:1; }
+	#BottomMenu a { text-decoration:none;white-space:nowrap;display:block; }
+	#BottomMenu a.static { padding-left:0.15em;padding-right:0.15em; }
+	#BottomMenu a.popout { background-image:url("/WebResource.axd?d=YAYach_zykzn7tRotFpEUqOnjJFGieJ7ZD_yEB3hdqZCh1VTI_TUNFRqszaGyQhTzNNfcTJs5YvnYAaogdSfxROLJEBMYCT9WVaF91TNVzA1&t=639319921590353778");background-repeat:no-repeat;background-position:right center;padding-right:14px; }
+	/* ]]> */
+</style></head>
+<body class="bodyBackground  humidity-control interior  ">
+	<!-- Google Tag Manager (noscript) --><noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-KFFVR2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+	
+    
+    
+
+	
+	
+
+	
+
+	<div id="MPOuterMost" class="container wide">
+		<form method="post" action="./humidity-control" onsubmit="javascript:return WebForm_OnSubmit();" id="MasterPageForm" class="form">
+<div class="aspNetHidden">
+<input type="hidden" name="ScriptManager1_TSM" id="ScriptManager1_TSM" value="" />
+<input type="hidden" name="StyleSheetManager1_TSSM" id="StyleSheetManager1_TSSM" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['MasterPageForm'];
+if (!theForm) {
+    theForm = document.MasterPageForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="https://ajax.aspnetcdn.com/ajax/4.6/1/WebForms.js" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+window.WebForm_PostBackOptions||document.write('<script type="text/javascript" src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPc79bbTkFhl5PPgfiFCLhdyNLvbSkBCyyV4KTHCej1LO6PVs9wlN0zSbWVMLYXqog2&amp;t=639319921590353778"><\/script>');//]]>
+</script>
+
+
+
+<script src="https://ajax.aspnetcdn.com/ajax/4.6/1/MenuStandards.js" type="text/javascript"></script>
+<script src="https://ajax.aspnetcdn.com/ajax/4.6/1/MicrosoftAjax.js" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+(window.Sys && Sys._Application && Sys.Observer)||document.write('<script type="text/javascript" src="/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yJ3y68t3QZiOJZa5px4layQXf1HBwX4a_cRMW8JXBR4eY1xx8BP3BrcSlZ0yRhRgBP8rHlSaPsAajmoL-Be1oXcUlBmR492k86StD5iZe3gC3fDP97anekU13ozAhPGGzIYBnvLbfgo66NV5VSYYjsQ1&t=1aa034c7"><\/script>');//]]>
+</script>
+
+<script src="https://ajax.aspnetcdn.com/ajax/4.6/1/MicrosoftAjaxWebForms.js" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+(window.Sys && Sys.WebForms)||document.write('<script type="text/javascript" src="/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadC69Q1vv9EeWxHfwL3Sp-KVeDQefyxGmg8DBNTedwTGhlw65mnt5P0PFeMC8ZD5twlqvJM5-_39rlFTppqcsR2HnuAIEh2KjADx7YiZ2XmX2qUTYDJILIHnwaH09tx50TlllhutxeUp2LaMDcCkga4w1&t=1aa034c7"><\/script>');function WebForm_OnSubmit() {
+null;
+return true;
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="738F2F5A" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="CfDJ8LavmiKAG7xOpKwDvEiznl8xajj8jVI4q9CtI1AJP2W2Q1JsY19Pjdgqz5FCtA8SXjvXEMZn26OEhWZSZAzjCTRBcvegjyKtgj/pO6v7BrBjq65zm2VvOCooEmRbz4CZUV3zEP5ouhedJOCHEw7IfgixPDt0yJtB9GG9MGv6KPOZ" />
+</div>
+            <input name="__HL-RequestVerificationToken" type="hidden" value="CfDJ8LavmiKAG7xOpKwDvEiznl_1JOEGtUC8kl_DO9NR5wKFsvZm-LsAxFd7Y3cJZBoLLJEyeVG7PY6G2bx07d5dHx4mmzT4-NyMjtZAD8rsWAPOaRpfXMW_c41ZYzOT6S1H_rkiGmB98JyGEhIXjuzws6A1" />
+			
+			
+			<div id="GlobalMain">
+				<script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'MasterPageForm', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+				
+			</div>
+
+
+			<!--mp_base--><div id="GlobalMessageContainer">
+                                                <div id="GlobalMessageContent" >
+                                                    <img ID="GlobalMsg_Img" alt="Global Message Icon" src="" aria-hidden="true" />&nbsp;&nbsp;
+                                                    <span id="GlobalMsg_Text"></span><br /><br />
+                                                </div>
+                                        </div>
+			
+			
+			
+			
+			
+			
+
+			<div id="react-setup" style="height:0">
+                
+                <script>
+                    window.fetchOCApi = function(url, params) {
+                        var formTokenElement = document.getElementsByName('__HL-RequestVerificationToken')[0];
+                        var formToken = formTokenElement ? formTokenElement.value : '';
+                        return fetch(url, {
+                            method: 'POST',
+                            body: JSON.stringify(params),
+                            headers: {
+                                RequestVerificationFormToken: formToken,
+                                'Content-Type': 'application/json'
+                            }
+                        }).then(function(response) {
+                            if (!response.ok) {
+                                return null;
+                            }
+                            return response.json().then(function(body) {
+                                return body ? body.data : null;
+                            });
+                        }).catch(function() {
+                            return null;
+                        });
+                    }
+                </script>
+            
+                <script>window.hlReactWidgetNonce = '87a5d338777a1d9dfb8a5cf934a37a953659ab05780a34ab84aac56a48b025c4';</script>
+                
+            <div id="__hl-activity-trace" 
+                traceId="baa66baa3ef2493c492c952208d1702d"
+                spanId="31d8d4619bf061ce"
+                tenantCode="PTG"
+                micrositeKey="4712341a-15b0-41ac-8808-2332a49e0e5c"
+                navigationKey="370ffbbd-2a05-4e58-8cdf-8a1693ed956c"
+                navigationName="humidity-control"
+                viewedByContactKey="00000000-0000-0000-0000-000000000000"
+                pageOrigin="http://www.ptg.org"
+                pagePath="/teacher-resources/caring-for-a-piano/humidity-control"
+                referrerUrl=""
+                userHostAddress="76.152.185.226 "
+                userAgent="Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+            ></div>
+                <div id="page-react-root"></div>
+                
+                <script id="hlReactRootLegacyRemote" defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRootLegacy/ReactRootLegacy~hlReactRootLegacyRemote.bundle.bca77948f3a96e848b6a.hash.js"></script> 
+                <script>window.reactroot_webpackPublicPath = 'https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/'</script>
+                <script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~runtime~main.bundle.11a017d1bb4836afc937.hash.js"></script> 
+                <script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~icons-_yarn_cache_fortawesome-pro-light-svg-icons-npm-7_1_0-36a798f648-c9d2dc4096_zip_node_mo-e7e80c.bundle.95ea46e48005bf00aa59.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~icons-_yarn_cache_fortawesome-pro-solid-svg-icons-npm-7_1_0-543a704882-1519895a78_zip_node_mo-bae77c.bundle.a8e7b7eb23896111ab74.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~vendor-_yarn_cache_call-bound-npm-1_0_4-359cfa32c7-ef2b96e126_zip_node_modules_call-bound_ind-cbc994.bundle.3e1f2229a99d7764e1a0.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~vendor-_yarn_cache_has-symbols-npm-1_1_0-9aa7dc2ac1-959385c986_zip_node_modules_has-symbols_i-f808fc.bundle.ec14ac70ac4cac1da3f3.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~vendor-_yarn_cache_lodash-npm-4_18_1-a64c3070ac-306fea53df_zip_node_modules_lodash_lodash_js.bundle.e793b6093958d631ec9e.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~vendor-_yarn_cache_side-channel-npm-1_1_1-3d97a5a6fb-5fa6393ff6_zip_node_modules_side-channel-b711cd.bundle.e6c2f1d9a97826d6ab3c.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~vendor-_yarn_cache_superagent-npm-10_2_3-792c09e71d-377bf938e6_zip_node_modules_superagent_li-c16a5a.bundle.8d13084be72b165f466e.hash.js"></script><script defer src="https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/ReactRoot/ReactRoot~main.bundle.23fa5740aa5d6734c6c1.hash.js"></script>  
+                <script>
+                    window.hl_tinyMceIncludePaths =  {
+                        cssIncludes: 'https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/Font-Awesome/7.1.0-pro/css/all.min.css|https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/themes/prism.min.css|https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/bootstrap/3.4.1/css/bootstrap.min.css|https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/Bundles/Desktop_bundle.min.87a683b57e80cd8537b79c6982573a901dcf1002.hash.css|https://d2x5ku95bkycr3.cloudfront.net/HigherLogic/jquery/jquery-ui-1.13.3.min.css|https://d132x6oi8ychic.cloudfront.net/higherlogic/microsite/generatecss/b8a61992-5ab2-4f34-a566-1f0d04fe7942/efd95387-08c5-48a8-bfb6-018a671d8af4/639039141121930000/34|https://fonts.googleapis.com/icon?family=Material+Icons|https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css|https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick-theme.css|<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/7.21.6/video-js.min.css" integrity="sha512-kCCb9I/QM9hw+hm+JlN2ounNo2bRFZ4r9guSBv0BYk7RezWV2H8eI1unYnpJrU8+2g773WW1qNG+fSQ0X7M3Tg==" crossorigin="anonymous" referrerpolicy="no-referrer">',
+                        tinymcejs: 'https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/JS/Common/hl_common_ui_tinymce.c73218cb8f9d17eb630140a72ea00de7f681539e.hash.js',
+                        hashmentionjs: 'https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/JS/Common/hl_common_ui_tinymce_hashmention.997e7c6729a9526d56cb96cad5a1d25067dae46c.hash.js',
+                        mentionjs: 'https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/JS/Common/hl_common_ui_tinymce_mention.4c2682bf9ef14395389ac26145482f3cb515922d.hash.js',
+                        hashtagjs: 'https://d3uf7shreuzboy.cloudfront.net/WebRoot/stable/Desktop/JS/Common/hl_common_ui_tinymce_hashtag.fc1dc7476607ad8351874a984e774e5f002c90f3.hash.js'
+                    };
+                </script>
+                <script>
+                    window.addEventListener('DOMContentLoaded', function (){
+                        window.renderReactRoot(
+                            [], 
+                            'page-react-root', 
+                            {"tenant":{"name":"Piano Technicians Guild","logoPath":"https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/ptglogoformyptg.jpeg","contactSummary":"<address>4444 Forest Avenue<br />Kansas City KS 66106<br />USA<br />Phone: 913-432-9975<br />FAX: 913-432-9986<br /></address>"},"communityKey":"00000000-0000-0000-0000-000000000000","micrositeKey":"4712341a-15b0-41ac-8808-2332a49e0e5c","micrositeGroupName":"teacher-resources","canUserEditPage":false,"isUserAuthenticated":false,"isUserSuperAdmin":false,"isUserCommunityAdmin":false,"isUserSiteAdmin":false,"isUserCommunityModerator":false,"currentUserContactKey":"00000000-0000-0000-0000-000000000000","showBioBubbles":true,"isTopicCommunity":false,"isSelfModerationCommunity":false,"useCommunityWebApi":false,"hlTest":null,"loginUrl":"/HigherLogic/Security/SSOStart.aspx?ReturnUrl=","hasTranslationsProduct":false,"colorPickerDefaults":{"primaryColor":"#FFFFFF","textOnPrimary":"#000000","secondaryColor":"#FFFFFF","textOnSecondary":"#000000","linkColor":"#0000FF","linkHoverColor":"#0099FF","footerBackgroundColor":"#199EC9","footerTextColor":"#FFFFFF"}}
+                        )
+                    });
+                </script>
+                
+                <svg aria-hidden="true" style="height: 0px;">
+                    <defs>
+                    <linearGradient id="skeleton-svg-gradient" x1="0" x2="1" y1="0" y2="1">
+                        <stop offset="0%" stop-color="rgba(239, 239, 239, 0.25)">
+                            <animate attributeName="stop-color" values="rgba(239, 239, 239, 0.25); rgba(68, 72, 85, 0.2); rgba(239, 239, 239, 0.25);" dur="3s" repeatCount="indefinite"></animate>
+                        </stop>
+                        <stop offset="100%" stop-color="rgba(68, 72, 85, 0.2)">
+                            <animate attributeName="stop-color" values="rgba(68, 72, 85, 0.2); rgba(239, 239, 239, 0.25); rgba(68, 72, 85, 0.2);" dur="3s" repeatCount="indefinite"></animate>
+                        </stop>
+                    </linearGradient>
+                    </defs>
+                </svg>
+            
+            </div>
+
+			<div id="MPOuterHeader" class="row siteFrame">
+				<div class="col-md-12">
+					<div id="HEADER" class="row">
+						<div class="col-md-12">
+							
+							
+							<div id="MPimage" class="MPimage">
+								<div id="mainskiplinkholder" class="skiplinkholder"><a id="skiplink" href="#MPContentArea">Skip to main content (Press Enter).</a></div>
+								<div id="MPheader" class="MPheader">
+									<div class="row">
+										<div class="col-md-12">
+											
+											<div class="pull-right">
+												<div class="inline">
+													
+
+<div class='HLWelcome HLWelcomeHeader'>
+
+    <script type="text/javascript">
+        
+        $(document).ready(function () {
+            $('.Picture_Profile').tipTip({ delay: 200 }); });
+
+        function toggleHelp() {
+            
+            if ($("ul#CompleteBarHelpContainer").is(":visible")) {
+                $("ul#CompleteBarHelpContainer").hide();
+            } else {
+                $("ul#CompleteBarHelpContainer").show();
+            }
+        }
+
+        // Added as onClick for logoutLink on back end if opted in
+        // On logout, removes the CREST API cookie that was added on login, whose value is a token used to authenticate to the API
+        function removeApiToken(tenantKey, token) {
+            hl_webapi_remove_cookie(tenantKey, token, tenantKey, "HLApiPassThrough");
+
+            window.location = "";
+            return false;
+        }
+
+        $(document).on('click', "span.CompleteBarClose", function (e) {
+
+            e.stopPropagation();
+            toggleHelp();
+            $(".btn-group").find('button#BtnShowProfile').dropdown('toggle');
+        });
+
+	</script>
+
+    
+
+    
+    <div class="EndDiv">
+    </div>
+    
+</div>
+
+
+												</div>
+											</div>
+											
+											<div class="pull-right">
+												<div id="auxskiplinkholder" class="skiplinkholder">
+													<a id="auxskiplink" href="#Logo">Skip auxiliary navigation (Press Enter).</a>
+												</div>
+												<div id="MPAuxNav" class="inline vertical-align-middle">
+													
+												</div>
+											</div>
+										</div>
+									</div>
+                                    
+									<div id="Logo" class="row" role="banner">
+										<div class="col-md-12">
+											<div id="DesktopLogoDiv" class="LogoImg inline">
+												<a href='https://my.ptg.org/teacher-resources/home' style=''>
+													<img src='https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/ptglogoformyptg.jpeg' alt="Teacher Resources logo. This will take you to the homepage" /></a>
+											</div>
+											<div id="PhoneLogoDiv" class="LogoImg inline">
+												<a href='' style='display: none'>
+													<img src='' alt="Teacher Resources logo. This will take you to the homepage" /></a>
+											</div>
+											<div id="SloganText" class="SloganText inline"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div style="clear: both"></div>
+							
+							
+						</div>
+					</div>
+					<div id="NAV" class="row traditional-nav">
+                        <div class="col-md-12">
+							
+								<div id="navskiplinkholder" class="skiplinkholder"><a id="navskiplink" href="#MPContentArea">Skip main navigation (Press Enter).</a></div>
+								<div id="MPButtonBar">
+									<nav class="navbar navbar-default">
+										<div class="navbar-header">
+
+											
+											<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse, .icon-bar-start">
+												<span class="sr-only">Toggle navigation</span>
+												<span class="icon-bar-start"></span>
+												<span class="icon-bar"></span>
+												<span class="icon-bar"></span>
+												<span class="icon-bar"></span>
+											</button>
+										</div>
+										<div class="collapse navbar-collapse navbar-ex1-collapse">
+											<div class="row">
+												<div class="col-md-12 ">
+													<ul class="nav navbar-nav">
+														<li ><a href='/teacher-resources/home'  ><span>Home</span></a></li><li ><a href='/teacher-resources/lesson-plans'  ><span>Lesson Plans</span></a></li><li ><a href='/teacher-resources/puzzles-activites'  ><span>Puzzles & Activities</span></a></li><li ><a href='/teacher-resources/how-does-a-piano-work'  ><span>How Does a Piano Work?</span></a></li><li ><a href='/teacher-resources/buying-a-piano'  ><span>Buying a Piano</span></a></li><li ><a href='/teacher-resources/caring-for-a-piano'  ><span>Caring for a Piano</span></a></li><li ><a href='/teacher-resources/history-of-the-piano'  ><span>History of the Piano</span></a></li><li ><a href='/teacher-resources/return-to-main-ptg-site'  ><span>PTG Homepage</span></a></li>
+													</ul>
+													
+												</div>
+											</div>
+										</div>
+									</nav>
+								</div>
+								<div class="MenuBarUnderline">
+								</div>
+							
+						</div>
+                    </div>
+
+					
+					
+				</div>
+			</div>
+			<div id="MPOuter" class="row siteFrame ">
+				
+				
+				<div id="ContentColumn" class="col-md-12">
+					<!--content-->
+					
+					
+					<div id="BreadCrumb" class="BreadCrumb">
+						
+					</div>
+					<div id="MPContentArea" class="MPContentArea" role="main">
+	
+						
+						
+
+						
+
+						<h1 id="PageTitleH1" qa-attribute="PageTitleH1">
+							Humidity Control
+						</h1>
+                        <input type="hidden" name="ctl00$DefaultMasterHdnCommunityKey" id="DefaultMasterHdnCommunityKey" value="00000000-0000-0000-0000-000000000000" />
+
+						<div id="FlashMessageContainer">
+
+</div>
+						
+                        
+						
+						
+    <div id="MainCopy_ContentWrapper">       
+        <div class="row row-wide clearfix "><div class="col-md-12 section1"><div class="ContentItemHtml"><div class="HtmlContent"><p><img src="https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/Teacher_Resource_Headers__5_.png" class="img-responsive" alt="" data-mce-hlimagekey="f2d75ba7-5888-5be8-30fd-d71c08c7fc3f" data-mce-hlselector="#TinyMceContent_ea0cd4f0-dceb-661a-2254-35ec19f6d1a7-tinyMceHtml" width="692" height="180" style="display: block; margin-left: auto; margin-right: auto;"></p></div><div class="HtmlFooter"></div></div></div></div><div class="row row-wide clearfix "><div class="col-md-12 section2"><div class="ContentItemHtml"><div class="HtmlContent"><p><img src="https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/White_2.png" class="img-responsive" alt="" data-mce-hlimagekey="dc44e06f-ce3f-7b26-1e55-db360acb14eb" data-mce-hlselector="#TinyMceContent_3c465b4d-8f75-3612-58c3-bf21cc2ad918-tinyMceHtml" width="9" height="10"></p></div><div class="HtmlFooter"></div></div></div></div><div class="row row-wide clearfix "><div class="col-md-12 section3"><div class="ContentItemHtml"><div class="HtmlContent"><p style="text-align: center;"><strong><span style="font-size: 24pt; font-family: 'book antiqua', palatino;">Humidity Control </span></strong></p></div><div class="HtmlFooter"></div></div><div class="ContentItemHtml"><div class="HtmlContent"><p><img src="https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/White_2.png" class="img-responsive" alt="" data-mce-hlimagekey="dc44e06f-ce3f-7b26-1e55-db360acb14eb" data-mce-hlselector="#TinyMceContent_3c465b4d-8f75-3612-58c3-bf21cc2ad918-tinyMceHtml" width="9" height="10"></p></div><div class="HtmlFooter"></div></div></div></div><div class="row row-wide clearfix "><div class="col-md-12 section4"><div class="ContentItemHtml"><div class="HtmlContent"><p><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Your piano is made primarily of wood, a versatile and beautiful material ideal for piano construction. However, being made of wood, your piano is greatly affected by humidity. Seasonal and even daily changes in humidity cause wood parts to swell and shrink, affecting tuning stability and touch. Extreme swings in humidity can eventually cause wood to crack and glue joints to fail. </span></p>
+<p><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Other materials in your piano also are affected by changes in moisture content in the air. The many felt and leather parts in your piano's action can change dimension, affecting regulation and friction, or stiffness of the touch. Very high humidity can even create condensation on metal parts such as strings, tuning pins and hardware, eventually causing them to rust.</span></p>
+<h3><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);"><strong>How does humidity level affect my piano's tuning?</strong></span></h3>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Swelling and shrinking of the piano's soundboard is the most immediate and noticeable effect of humidity change. The soundboard, a sheet of wood approximately 3/8 of an inch thick, is made with a slightly crowned shape. The strings pass over the soundboard and are connected to it by a wooden piece called a bridge. The upward crown of the soundboard presses the bridge tightly against the strings.</span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">As the moisture level in the soundboard increases during periods of high relative humidity, the crown expands and pushes the bridge harder against the strings. The strings are stretched tighter and the piano's pitch rises. Because this increase in crown is greater in the center of the soundboard than at the edges, the pitch rises more in the middle octaves than in the bass or treble registers. </span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">During periods of low relative humidity the soundboard shrinks, reducing the crown and decreasing pressure against the strings. The pitch drops, again with the greatest effect noticeable in the center of the keyboard. When relative humidity returns to its previous level, the average pitch of all the strings will return to normal, although the exact pitch of individual strings will be slightly changed from their original settings. Thus, a piano only will stay in tune as long as the relative humidity level in the air surrounding the soundboard remains constant. Extreme humidity changes require making greater changes in string tension to bring the piano into tune. This upsets the equilibrium between the string tension and the piano frame, and the piano never becomes stable.</span></p>
+<h3><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);"><strong>What is relative humidity?</strong></span></h3>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Wood swells and shrinks in response to changes in the relative humidity of the air around it. Relative humidity (RH) is the amount of moisture contained in the air, compared to the maximum amount of moisture that the air is capable of holding. The moisture content of air is affected by weather as well as conditions and activities within the home, while the moisture- holding capacity of air varies with temperature. One way of thinking about RH is that it is a measure of air's tendency to absorb or release moisture to its surroundings. Thus when the RH of air in a room increases, moisture will tend to transfer from the air to wood and other absorbent materials in the room. When the RH of air decreases, moisture will transfer from other materials back into the air. The RH of the atmosphere is always changing by the hour, and more dramatically, with the seasons. Consequently, the wood and felt parts in your piano are constantly changing dimension as they absorb and release moisture.</span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Since RH depends upon the temperature and moisture content of the air, it is not possible to maintain a constant RH by controlling room temperature alone. In fact, maintaining an even temperature while moisture content varies will cause RH to change.</span></p>
+<h3><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);"><strong>What can be done to minimize humidity problems?</strong></span></h3>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Keeping the humidity level around your piano as constant as possible will help it stay in tune longer as well as slow such damage as soundboard cracks, loose tuning pins, and glue joint failures. The first and simplest action you can take is to position your piano away from areas where it would be exposed to extremes of temperature and humidity such as heating and cooling vents, stoves, doors and windows. Direct sunlight is especially damaging. If your home is not well insulated, an interior wall is preferable to an outside wall. </span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Controlling the humidity within the home is another step you can take to preserve your instrument. In most areas of the country the relative humidity is very low during the cold winter season, and very high during the spring and summer. In other areas these humidity cycles are reversed. Wherever you live, you have probably noticed the symptoms of low RH (shocks from static electricity when sliding out of a car or after walking across carpet), and the signs of high RH (limp, soggy feeling newspapers and sticking doors). To monitor RH changes in your home, you may wish to purchase a moderately priced wall hygrometer available from most instrument supply companies or electronics stores.</span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">Use of a room humidifier during dry seasons will help somewhat. However, too much moisture added to a room during winter months can cause condensation to form on cold surfaces such as windows, eventually causing mildew, rot, and in extreme cases, damage to the building structure. During the humid season de- humidification is needed. If your humid season is winter, keeping the home evenly heated will help. However, humid summer situations require much more elaborate de- humidification systems. Unfortunately, it is seldom possible to adequately control the relative humidity of a piano by controlling the room environment alone.</span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">A very practical and effective answer to humidity problems is to have a humidity control system installed in the piano itself. These systems consist of three parts: a humidifier for adding moisture to the air, a dehumidifier for eliminating excess moisture, and a humidistat or control unit which senses the RH of the air within the piano and activates the system to add or remove moisture as needed. These systems are designed to maintain the RH of the air within the piano at the ideal level of 42%. The components are installed out of sight, inside the case of a vertical piano or under the soundboard of a grand. They are easy to maintain, and can be installed by your piano technician.</span></p>
+<h3><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);"><strong>How will humidity control benefit my piano?</strong></span></h3>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">While not eliminating the need for regular piano maintenance, humidity control will allow more stable tunings by reducing the radical pitch changes your piano may experience through the seasons. When your piano stays closer to its correct pitch level of A440 (A-440 cycles per second), your technician does not have to perform a large pitch raising or lowering procedure prior to fine tuning. Thus, a balance of forces is maintained between the strings and the frame of the piano, allowing more accurate and stable tunings to be done.</span></p>
+<p style="padding-left: 40px;"><span style="font-family: 'book antiqua', palatino; font-size: 14pt; color: rgb(0, 0, 0);">In addition, a stable environment will help to preserve your piano through the years. Wood parts, glue joints, metal parts and your piano's finish will all last longer if not subjected to excessive humidity swings. Maintaining the correct environment will preserve your piano investment for a lifetime of enjoyment.</span></p></div><div class="HtmlFooter"></div></div></div></div><div class="row row-wide clearfix "><div class="col-md-12 section5"><div class="ContentItemHtml"><div class="HtmlContent"><p><img src="https://higherlogicdownload.s3.amazonaws.com/PTG/4712341a-15b0-41ac-8808-2332a49e0e5c/UploadedImages/White_2.png" class="img-responsive" alt="" data-mce-hlimagekey="dc44e06f-ce3f-7b26-1e55-db360acb14eb" data-mce-hlselector="#TinyMceContent_3c465b4d-8f75-3612-58c3-bf21cc2ad918-tinyMceHtml" width="35" height="40"></p></div><div class="HtmlFooter"></div></div></div></div>
+        <div id="MainCopy_extraPanel">
+		
+        
+	</div>
+        
+    </div>
+
+						
+						
+
+						
+					
+</div>
+					
+					
+					<!--end content-->
+				</div>
+
+			</div>
+
+			<div id="MPOuterFooter" class="row siteFrame">
+				<div id="FOOTER" class="col-md-12">
+					
+					
+					<div id="MPFooter" class="row">
+						<div class="Footer col-md-12">
+							<div id="FooterContent">
+	
+							
+</div>
+							<div id="MPBottomMenu" class="MPBottomMenu" align="center">
+								
+								<a href="#BottomMenu_SkipLink" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">Skip Navigation Links</a><div CssSelectorClass="MPBottomNav" id="BottomMenu">
+	<ul class="level1">
+		<li><a class="level1" href="/teacher-resources/privacypolicy">Privacy Policy</a></li><li><a class="level1" href="/teacher-resources/ptgorg" target="_blank">www.ptg.org</a></li>
+	</ul>
+</div><a id="BottomMenu_SkipLink"></a>
+							</div>
+						</div>
+					</div>
+					<div class="row">
+						<div id="MPCopyright" class="col-md-12">
+							Copyright © 2026 Piano Technicians Guild. All rights reserved.
+							
+						</div>
+					</div>
+					
+					
+					
+					<div class="row">
+						<div class="col-md-12"></div>
+					</div>
+					
+
+				</div>
+			</div>
+
+			<div id="MPFooterLink" class="row siteFrame">
+				<div class="col-md-12">
+					<div id="MPFooterLinkContent">
+						<a href="http://www.higherlogic.com" target="_blank">Powered by Higher Logic</a>
+					</div>
+				</div>
+			</div>
+			<!--mp_base--><div id="GlobalPopupContainer">
+                                                <div id="GlobalPopupContent" >
+                                                    <img ID="imgGlobalProcessing" alt="Global message icon" src="https://d2x5ku95bkycr3.cloudfront.net/img/loading.gif" />
+                                                </div>
+                                             </div>
+			
+			
+		
+
+<script type="text/javascript">
+//<![CDATA[
+var _suppressGlobalPopupContainer = false;
+              
+                                    Sys.Application.add_load(GlobalApplicationLoadHandler);
+
+                                    function GlobalApplicationLoadHandler(sender, args) {
+                                        var prm = Sys.WebForms.PageRequestManager.getInstance();
+                                        if (!prm.get_isInAsyncPostBack()) {
+                                            prm.add_initializeRequest(initRequest);
+                                            prm.add_endRequest(endRequest);
+                                        }
+                                    }
+                                    function initRequest(sender, args) {
+                                        if (!_suppressGlobalPopupContainer) {
+                                            hl_common_ui_blockUI();
+                                        }
+                                    }
+
+                                    function endRequest(sender, args) {
+                                         hl_common_ui_unBlockUI();
+                                    }window.__TsmHiddenField = $get('ScriptManager1_TSM');$('div#AuxMenu > ul > li').last().find('a').css('border-right','0px solid #FFF');//]]>
+</script>
+<script type='text/javascript'>new Sys.WebForms.Menu({ element: 'BottomMenu', disappearAfter: 500, orientation: 'horizontal', tabIndex: 0, disabled: false });</script>
+<script src="https://my.ptg.org/HigherLogic/Security/CrossSiteLoginJS.aspx?Ticks=639340517387578328&amp;LoggedIn=False" type="text/javascript"></script></form>
+	</div>
+	<script>
+
+        
+
+		$(document).ready(function () {
+
+			var path = window.location.pathname;
+			var lastChar = path.substr(-1); // Selects the last character
+			if (lastChar != '?' && lastChar != '/' && lastChar != ';') { // If the last character is not a slash
+				path = path + '/'; // Append a slash to it.
+			}
+
+			$('ul.navbar-nav a').each(function () {
+				var myHref = $(this).attr('href').split("?")[0];
+				var lastChar2 = myHref.substr(-1); // Selects the last character
+				if (lastChar2 != '?' && lastChar2 != '/' && lastChar2 != ';') { // If the last character is not a slash
+					myHref = myHref + '/'; // Append a slash to it.
+				}
+				if (path == myHref) {
+					$(this).parents('li').last().addClass('active current-page');
+					$(this).parent('li').addClass('active current-page');
+				}
+			});
+
+
+
+			$('#modalTags').on('tagAdded',
+				function () {
+					var oldCount = parseInt($('#litCommunityTagsCount').text());
+					$('#litCommunityTagsCount').text(oldCount + 1);
+				}).on('tagRemoved',
+					function () {
+						var oldCount = parseInt($('#litCommunityTagsCount').text());
+						$('#litCommunityTagsCount').text(oldCount - 1);
+					});
+
+			var isImpersonating = false;
+			var isADLogin = false;
+
+            
+
+			$(window).on('scroll',
+				function () {
+
+					var navHeight = $("#HEADER").height() ?? 0;
+					// Creating a stickyNav-filler to fill in the position of the stickyNav when it pops out of its position in the DOM to avoid the flicker experience
+					if ($(document).scrollTop() > navHeight) {
+
+						if (isImpersonating)
+							$('#pnlImpersonation').addClass('sticky');
+
+						if ($('.stickyNav-filler').length === 0) {
+							$('#NAV').parent()
+								.append($('<div class="stickyNav-filler"></div>').height($('#NAV').height()));
+							$('#NAV').addClass(
+                                'stickyNav stickyNav-wide ');
+						}
+					} else {
+
+						if (isImpersonating)
+							$('#pnlImpersonation').removeClass('sticky');
+
+						if ($('.stickyNav-filler').length > 0) {
+							$('.stickyNav-filler').remove();
+							$('#NAV').removeClass(
+                                'stickyNav stickyNav-wide ');
+						}
+					}
+				});
+
+            
+
+			let iframe = document.querySelector('iframe[id^="easyXDM_HLeasyXDM"]');
+			iframe.ariaHidden = 'true';
+		});
+
+        //var btn = $.fn.button.noConflict(); // reverts $.fn.button to jqueryui btn
+        //$.fn.btn = btn; // assigns bootstrap button functionality to $.fn.btn
+    </script>
+</body>
+
+</html>
